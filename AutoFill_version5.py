@@ -146,8 +146,12 @@ data_hierarchy = {
             "Overlapping assignment": {
                 "Status": "Unreviewed",
                 "Severity": "Unset",
-                "Comment": "No subject to the coding guide test."
-                            
+                "Comment": "No subject to the coding guide test."                        
+            },
+            "Possibly unintended evaluation of expression because of operator precedence rules": {
+                "Status": "To fix",
+                "Severity": "High",
+                "Comment": "Modified SW to be released \n \nIt is intended to follow the priority of operator"                          
             },
             "Qualifier removed in conversion": {
                 "Status": "Unreviewed",
@@ -192,6 +196,11 @@ data_hierarchy = {
                 "Status": "Not a defect",
                 "Severity": "High",
                 "Comment": "Input index range is limited by logic and data."
+            },
+            "ARR37-C": {
+                "Status": "Unreviewed",
+                "Severity": "Unset",
+                "Comment": "No subject to the coding guide test."
             }
         },
         
@@ -228,6 +237,11 @@ data_hierarchy = {
                 "Status": "Not a defect",
                 "Severity": "Low",
                 "Comment": "For this violation is due to the type difference of argument <void *dst> and casted variable <char *d>.  However, the argument <void *dst> was previously aligned (or defined) to refer only to the received CAN buffer.  CAN buffer is strictly formatted by specification (DLC, signal length, signal address, it can not be distorted or changed by any other external disturbance.  Therefore, this code does not affect SW functional actions nor security attacks."
+            },
+            "EXP46-C": {
+                "Status": "Unreviewed",
+                "Severity": "Unset",
+                "Comment": "No subject to the coding guide test."
             }
         },
         
