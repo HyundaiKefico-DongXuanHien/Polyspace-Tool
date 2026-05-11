@@ -198,9 +198,9 @@ data_hierarchy = {
                 "Comment": "Input index range is limited by logic and data."
             },
             "ARR37-C": {
-                "Status": "Unreviewed",
-                "Severity": "Unset",
-                "Comment": "No subject to the coding guide test."
+                "Status": "Not a defect",
+                "Severity": "Medium",
+                "Comment": "The code itself poses a risk of violation, but the memory of the structure used for code operation is fixed, and the variables applied to the operation do not exceed the size of the structure. This code is to access a fixed range of structural members (fixed memory area) and should have no problem in actual operation."
             }
         },
         
@@ -239,9 +239,9 @@ data_hierarchy = {
                 "Comment": "For this violation is due to the type difference of argument <void *dst> and casted variable <char *d>.  However, the argument <void *dst> was previously aligned (or defined) to refer only to the received CAN buffer.  CAN buffer is strictly formatted by specification (DLC, signal length, signal address, it can not be distorted or changed by any other external disturbance.  Therefore, this code does not affect SW functional actions nor security attacks."
             },
             "EXP46-C": {
-                "Status": "Unreviewed",
+                "Status": "To Fix",
                 "Severity": "Unset",
-                "Comment": "No subject to the coding guide test."
+                "Comment": "This issue was detected under EXP46-C due to the mixed use of bitwise and relational operators without explicit parentheses. However, by C operator precedence, the expression is effectively equivalent to ((Cfg_IniJtEmjErr >> fuelcutinjch) & 1), so it produces the same result as the intended LSB check after shifting. Therefore, there is no functional impact in the current implementation, although rewriting it explicitly is recommended for readability and rule compliance."
             }
         },
         
